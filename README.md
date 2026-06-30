@@ -55,7 +55,7 @@ Empat efek yang digunakan:
 | 1      | 🌫️ Gaussian Blur   | Area menjadi buram dengan transisi halus.                            |
 | 2      | 🟦 Pixelation     | Area berubah menjadi tampilan kotak-kotak (mosaic).                  |
 | 3      | 🎨 Cartoon        | Area berubah menjadi gaya kartun menggunakan kombinasi smoothing dan edge detection. |
-| 4      | ⚡ Edge Detection   | Area hanya menampilkan garis tepi objek sehingga terlihat futuristik.  |
+| 4      | ⚡ Edge Detection   | Area hanya menampilkan garis tepi objek sehingga terlihat futuristik.    |
 
 Setiap rectangle baru akan mendapatkan efek secara berurutan:
 
